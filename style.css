@@ -1,0 +1,193 @@
+body {
+    font-family: "Raleway", sans-serif;
+    margin: 0;
+}
+
+html {
+    margin: 0;
+}
+
+p,
+a {
+    font-size: 10px;
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    height: 100vh;
+    background-image: url(imagenes/fondo-gamer.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.portada-contenido {
+    position: relative;
+    top: 40%;
+    width: 90%;
+    text-align: center;
+}
+
+.eslogan {
+    font-family: "Raleway", sans-serif;
+    font-size: 38px;
+    color: #9CA3AF;
+
+}
+
+.portada-contenido h1 {
+    font-family: "Raleway", sans-serif;
+    font-size: 38px;
+    color: white;
+}
+
+.boton {
+    display: inline-block;
+    background-color: none;
+    color: #9CA3AF;
+    padding: 10px;
+    cursor: pointer;
+    transition: color 0.25s, transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    border: 1px solid #9CA3AF;
+}
+
+.boton:hover {
+    border-color: #D94A5E;
+    color: #D94A5E;
+    box-shadow: 0 0.5em 0.5em -0.4em;
+}
+
+main {
+    text-align: center;
+}
+
+#descripcion {
+    margin: 3%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#descripcion div img {
+    width: 300px;
+    max-width: 500px;
+    height: auto;
+    border: solid 1px #9CA3AF;
+    display: block;
+
+}
+
+#descripcion div a {
+    margin-top: 20px;
+}
+
+#descripcion>div {
+    margin: 3%;
+}
+
+#inventario {
+    background-color: #1F2227;
+    color: #9CA3AF;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.inventario-contenido {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.inventario-contenido h2,
+.inventario-contenido>p {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#inventarios>div,
+#inventario article {
+    margin: 1%;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 12px;
+
+}
+
+.producto img {
+    width: 250px;
+    max-width: 100%;
+    border: solid black;
+}
+
+.producto p {
+    color: #E1304B;
+    font-weight: bold;
+    font-size: 18px;
+}
+s
+#contacto {
+    background-color: #282C34;
+    margin: 0;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.titulo-contacto {
+    font-family: "Raleway", sans-serif;
+    font-size: 20px;
+    color: #9CA3AF;
+   
+    color:var(--acento);
+}
+.contacto-contenido {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+#contacto img{
+    width: 30px;
+    border:none;
+    vertical-align: middle;
+   
+}
+.contacto {
+    margin: 1%;
+}
+#contacto h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    color: #9CA3AF;
+    margin: 0;
+}
+#contacto h2,
+#contacto p {
+    margin: 0;
+}
+footer {
+    margin-top: 0;
+    background-color: #1F2227;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    color: #9CA3AF;
+    text-align: center;
+    padding: 20px 0;
+}
+footer p {
+    margin: 3px;
+}
+.nombre-sitio {
+    font-family: "Raleway", sans-serif;
+    font-size: 38px;
+    color: #9CA3AF;
+}
